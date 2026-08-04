@@ -1,0 +1,75 @@
+{
+  "selected_model": "LogisticRegression",
+  "cv_roc_auc_train": 0.9243071743071741,
+  "held_out_test_metrics": {
+    "accuracy": 0.8360655737704918,
+    "balanced_accuracy": 0.8349567099567099,
+    "precision": 0.8484848484848485,
+    "recall": 0.8484848484848485,
+    "f1": 0.8484848484848485,
+    "roc_auc": 0.9188311688311689
+  },
+  "confusion_matrix_test": [
+    [
+      23,
+      5
+    ],
+    [
+      5,
+      28
+    ]
+  ],
+  "best_params": {
+    "model__C": 0.1,
+    "model__solver": "liblinear"
+  },
+  "all_models_compared": [
+    {
+      "model": "LogisticRegression",
+      "cv_roc_auc": 0.9243071743071741,
+      "test_accuracy": 0.8360655737704918,
+      "test_balanced_accuracy": 0.8349567099567099,
+      "test_precision": 0.8484848484848485,
+      "test_recall": 0.8484848484848485,
+      "test_f1": 0.8484848484848485,
+      "test_roc_auc": 0.9188311688311689,
+      "best_params": {
+        "model__C": 0.1,
+        "model__solver": "liblinear"
+      }
+    },
+    {
+      "model": "RandomForest",
+      "cv_roc_auc": 0.9128334628334629,
+      "test_accuracy": 0.7868852459016393,
+      "test_balanced_accuracy": 0.7813852813852814,
+      "test_precision": 0.7777777777777778,
+      "test_recall": 0.8484848484848485,
+      "test_f1": 0.8115942028985508,
+      "test_roc_auc": 0.9004329004329004,
+      "best_params": {
+        "model__max_depth": 5,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 100
+      }
+    },
+    {
+      "model": "GradientBoosting",
+      "cv_roc_auc": 0.90011655011655,
+      "test_accuracy": 0.7704918032786885,
+      "test_balanced_accuracy": 0.7662337662337663,
+      "test_precision": 0.7714285714285715,
+      "test_recall": 0.8181818181818182,
+      "test_f1": 0.7941176470588235,
+      "test_roc_auc": 0.8690476190476191,
+      "best_params": {
+        "model__learning_rate": 0.05,
+        "model__max_depth": 2,
+        "model__n_estimators": 100
+      }
+    }
+  ],
+  "n_unique_patients_after_dedup": 302,
+  "train_size": 241,
+  "test_size": 61
+}

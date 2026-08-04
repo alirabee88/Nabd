@@ -1,0 +1,37 @@
+{
+  "fields": [
+    {"name": "age", "type": "number", "label": "السن", "min": 18, "max": 100, "step": 1, "default": 50, "help": "بالسنين"},
+    {"name": "sex", "type": "select", "label": "النوع", "options": [{"value": 1, "label": "ذكر"}, {"value": 0, "label": "أنثى"}]},
+    {"name": "cp", "type": "select", "label": "نوع ألم الصدر", "options": [
+      {"value": 0, "label": "ذبحة صدرية نمطية (Typical angina)"},
+      {"value": 1, "label": "ذبحة صدرية غير نمطية (Atypical angina)"},
+      {"value": 2, "label": "ألم غير مرتبط بالقلب (Non-anginal pain)"},
+      {"value": 3, "label": "بدون أعراض (Asymptomatic)"}
+    ]},
+    {"name": "trestbps", "type": "number", "label": "ضغط الدم وقت الراحة", "min": 80, "max": 220, "step": 1, "default": 120, "help": "mm Hg"},
+    {"name": "chol", "type": "number", "label": "الكوليسترول في الدم", "min": 100, "max": 600, "step": 1, "default": 200, "help": "mg/dl"},
+    {"name": "fbs", "type": "select", "label": "سكر الصيام أعلى من 120 mg/dl؟", "options": [{"value": 1, "label": "نعم"}, {"value": 0, "label": "لا"}]},
+    {"name": "restecg", "type": "select", "label": "نتيجة تخطيط القلب وقت الراحة", "options": [
+      {"value": 0, "label": "طبيعي"},
+      {"value": 1, "label": "شذوذ في موجة ST-T"},
+      {"value": 2, "label": "تضخم بالبطين الأيسر"}
+    ]},
+    {"name": "thalach", "type": "number", "label": "أعلى معدل ضربات قلب تم الوصول له", "min": 60, "max": 220, "step": 1, "default": 150},
+    {"name": "exang", "type": "select", "label": "ذبحة صدرية بسبب الجهد؟", "options": [{"value": 1, "label": "نعم"}, {"value": 0, "label": "لا"}]},
+    {"name": "oldpeak", "type": "number", "label": "انخفاض ST بسبب الجهد", "min": 0, "max": 6.5, "step": 0.1, "default": 1.0},
+    {"name": "slope", "type": "select", "label": "ميل جزء ST وقت أعلى جهد", "options": [
+      {"value": 0, "label": "صاعد (Upsloping)"},
+      {"value": 1, "label": "مستوي (Flat)"},
+      {"value": 2, "label": "نازل (Downsloping)"}
+    ]},
+    {"name": "ca", "type": "select", "label": "عدد الشرايين الرئيسية الظاهرة بالأشعة", "options": [
+      {"value": 0, "label": "0"}, {"value": 1, "label": "1"}, {"value": 2, "label": "2"}, {"value": 3, "label": "3"}, {"value": 4, "label": "4"}
+    ]},
+    {"name": "thal", "type": "select", "label": "نتيجة اختبار الثلاسيميا (Thalassemia)", "options": [
+      {"value": 0, "label": "غير معروف"},
+      {"value": 1, "label": "طبيعي (Normal)"},
+      {"value": 2, "label": "خلل ثابت (Fixed defect)"},
+      {"value": 3, "label": "خلل قابل للعكس (Reversible defect)"}
+    ]}
+  ]
+}
